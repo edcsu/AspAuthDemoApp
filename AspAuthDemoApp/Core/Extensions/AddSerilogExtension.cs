@@ -22,7 +22,7 @@ namespace AspAuthDemoApp.Core.Extensions
                     .Enrich.WithThreadId()
                     .Enrich.WithMachineName()
                     .Enrich.WithThreadName()
-                    .Enrich.WithClientAgent()
+                    .Enrich.WithRequestHeader("User-Agent")
                     .Enrich.WithClientIp()
                     .Enrich.WithProcessId()
                     .Enrich.WithProcessName()

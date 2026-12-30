@@ -4,7 +4,7 @@
     {
         public static JwtConfig GetJwtConfig(this IConfiguration config)
         {
-            return config.GetSection(JwtConfig.SectionName).Get<JwtConfig>();
+            return config.GetSection(JwtConfig.SectionName).Get<JwtConfig>()!;
         }
     }
 }
