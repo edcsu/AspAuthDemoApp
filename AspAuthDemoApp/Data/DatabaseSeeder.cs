@@ -1,5 +1,5 @@
 ﻿using AspAuthDemoApp.Feature.Authentication.Models;
-using IdentityModel;
+using Duende.IdentityModel;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Serilog;
